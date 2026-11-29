@@ -2,7 +2,7 @@
   "baseline_at": "2026-11-03T03:26:51+00:00",
   "baseline_max_sku": 10396,
   "initialized": true,
-  "last_success_heartbeat": "2026-11-29T08:40:21+00:00",
+  "last_success_heartbeat": "2026-11-29T17:11:25+00:00",
   "notified": {
     "10397": {
       "issue_url": "https://github.com/ZHIQIANGHU2021/chicago-regimentals-monitor/issues/3",
@@ -79,6 +79,22 @@
   },
   "outbox": {},
   "pending": {
+    "10384": {
+      "first_seen": "2026-11-29T17:11:25+00:00",
+      "product": {
+        "branch": "東京店",
+        "category": "無可動実銃",
+        "eligible": false,
+        "price_jpy": 308000,
+        "reason": "detail_not_checked",
+        "release_date": null,
+        "sku": "10384",
+        "status": "在庫あり",
+        "title": "ブレン Mk I M 軽機関銃 (#2T.41)",
+        "url": "https://www.regimentals.jp/shop/g/g10384/"
+      },
+      "reason": "old_sku_needs_official_new_arrival_evidence"
+    },
     "10386": {
       "first_seen": "2026-11-28T12:00:12+00:00",
       "product": {
@@ -320,6 +336,7 @@
     "10381": "2026-11-03T03:26:51+00:00",
     "10382": "2026-11-03T03:26:51+00:00",
     "10383": "2026-11-03T03:26:51+00:00",
+    "10384": "2026-11-29T17:11:25+00:00",
     "10386": "2026-11-28T12:00:12+00:00",
     "10388": "2026-11-03T03:26:51+00:00",
     "10391": "2026-11-03T03:26:51+00:00",
