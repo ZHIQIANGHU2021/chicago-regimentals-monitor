@@ -2,7 +2,7 @@
   "baseline_at": "2026-11-03T03:26:51+00:00",
   "baseline_max_sku": 10396,
   "initialized": true,
-  "last_success_heartbeat": "2026-11-30T15:42:03+00:00",
+  "last_success_heartbeat": "2026-12-01T06:10:18+00:00",
   "notified": {
     "10397": {
       "issue_url": "https://github.com/ZHIQIANGHU2021/chicago-regimentals-monitor/issues/3",
@@ -121,7 +121,7 @@
         "reason": "detail_not_checked",
         "release_date": null,
         "sku": "1979",
-        "status": "在庫あり",
+        "status": "商談中",
         "title": "トンプソン M1 短機関銃 (#110628)",
         "url": "https://www.regimentals.jp/shop/g/g1979/"
       },
