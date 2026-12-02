@@ -75,23 +75,13 @@
     "10414": {
       "issue_url": "https://github.com/ZHIQIANGHU2021/chicago-regimentals-monitor/issues/19",
       "notified_at": "2026-11-26T11:21:25+00:00"
-    }
-  },
-  "outbox": {
+    },
     "10415": {
-      "branch": "東京店",
-      "category": "無可動実銃",
-      "detected_at": "2026-12-02T02:31:03+00:00",
-      "eligible": true,
-      "price_jpy": 352000,
-      "reason": "verified",
-      "release_date": "2026-12-01",
-      "sku": "10415",
-      "status": "在庫あり",
-      "title": "トンプソン M1A1 短機関銃 (#688181)",
-      "url": "https://www.regimentals.jp/shop/g/g10415/"
+      "issue_url": "https://github.com/ZHIQIANGHU2021/chicago-regimentals-monitor/issues/21",
+      "notified_at": "2026-12-02T02:31:10+00:00"
     }
   },
+  "outbox": {},
   "pending": {
     "10384": {
       "first_seen": "2026-11-29T17:11:25+00:00",
