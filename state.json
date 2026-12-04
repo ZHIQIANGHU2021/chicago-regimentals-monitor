@@ -2,7 +2,7 @@
   "baseline_at": "2026-11-03T03:26:51+00:00",
   "baseline_max_sku": 10396,
   "initialized": true,
-  "last_success_heartbeat": "2026-12-03T01:00:05+00:00",
+  "last_success_heartbeat": "2026-12-04T01:57:33+00:00",
   "notified": {
     "10397": {
       "issue_url": "https://github.com/ZHIQIANGHU2021/chicago-regimentals-monitor/issues/3",
@@ -114,6 +114,38 @@
         "url": "https://www.regimentals.jp/shop/g/g10386/"
       },
       "reason": "old_sku_needs_official_new_arrival_evidence"
+    },
+    "10416": {
+      "first_seen": "2026-12-04T01:57:33+00:00",
+      "product": {
+        "branch": "東京店",
+        "category": "無可動実銃",
+        "eligible": false,
+        "price_jpy": 176000,
+        "reason": "excluded_title",
+        "release_date": null,
+        "sku": "10416",
+        "status": "在庫あり",
+        "title": "管打式 ペンシルベニア・ライフル デイビー・クロケット・モデル (復刻品、#536)",
+        "url": "https://www.regimentals.jp/shop/g/g10416/"
+      },
+      "reason": "excluded_title"
+    },
+    "10417": {
+      "first_seen": "2026-12-04T01:57:33+00:00",
+      "product": {
+        "branch": "東京店",
+        "category": "無可動実銃",
+        "eligible": true,
+        "price_jpy": 143000,
+        "reason": "verified",
+        "release_date": "2026-11-03",
+        "sku": "10417",
+        "status": "在庫あり",
+        "title": "ホーケン フリント・ロック ライフル (復刻品、#640)",
+        "url": "https://www.regimentals.jp/shop/g/g10417/"
+      },
+      "reason": "release_date_not_recent"
     },
     "1979": {
       "first_seen": "2026-11-28T03:15:33+00:00",
@@ -368,6 +400,8 @@
     "10413": "2026-11-22T06:19:39+00:00",
     "10414": "2026-11-26T11:21:18+00:00",
     "10415": "2026-12-02T02:31:03+00:00",
+    "10416": "2026-12-04T01:57:33+00:00",
+    "10417": "2026-12-04T01:57:33+00:00",
     "1297": "2026-11-03T03:26:51+00:00",
     "1389": "2026-11-03T03:26:51+00:00",
     "1445": "2026-11-03T03:26:51+00:00",
