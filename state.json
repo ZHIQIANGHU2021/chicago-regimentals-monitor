@@ -2,7 +2,7 @@
   "baseline_at": "2026-11-03T03:26:51+00:00",
   "baseline_max_sku": 10396,
   "initialized": true,
-  "last_success_heartbeat": "2026-12-04T01:57:33+00:00",
+  "last_success_heartbeat": "2026-12-04T13:40:56+00:00",
   "notified": {
     "10397": {
       "issue_url": "https://github.com/ZHIQIANGHU2021/chicago-regimentals-monitor/issues/3",
@@ -192,6 +192,22 @@
         "status": "商談中",
         "title": "CZ 805 BREN A2 自動小銃 (#B393707)",
         "url": "https://www.regimentals.jp/shop/g/g3836/"
+      },
+      "reason": "old_sku_needs_official_new_arrival_evidence"
+    },
+    "4935": {
+      "first_seen": "2026-12-04T13:40:56+00:00",
+      "product": {
+        "branch": "東京店",
+        "category": "無可動実銃",
+        "eligible": false,
+        "price_jpy": 440000,
+        "reason": "detail_not_checked",
+        "release_date": null,
+        "sku": "4935",
+        "status": "在庫あり",
+        "title": "MP5A5 短機関銃 (POF製、#B45481)",
+        "url": "https://www.regimentals.jp/shop/g/g4935/"
       },
       "reason": "old_sku_needs_official_new_arrival_evidence"
     },
@@ -500,6 +516,7 @@
     "4862": "2026-11-03T03:26:51+00:00",
     "4882": "2026-11-03T03:26:51+00:00",
     "4890": "2026-11-03T03:26:51+00:00",
+    "4935": "2026-12-04T13:40:56+00:00",
     "5049": "2026-11-03T03:26:51+00:00",
     "5093": "2026-11-03T03:26:51+00:00",
     "510": "2026-11-03T03:26:51+00:00",
