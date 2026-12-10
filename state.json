@@ -2,7 +2,7 @@
   "baseline_at": "2026-11-03T03:26:51+00:00",
   "baseline_max_sku": 10396,
   "initialized": true,
-  "last_success_heartbeat": "2026-12-10T05:40:59+00:00",
+  "last_success_heartbeat": "2026-12-10T21:24:24+00:00",
   "notified": {
     "10397": {
       "issue_url": "https://github.com/ZHIQIANGHU2021/chicago-regimentals-monitor/issues/3",
@@ -81,7 +81,21 @@
       "notified_at": "2026-12-02T02:31:10+00:00"
     }
   },
-  "outbox": {},
+  "outbox": {
+    "10418": {
+      "branch": "東京店",
+      "category": "無可動実銃",
+      "detected_at": "2026-12-10T21:24:24+00:00",
+      "eligible": true,
+      "price_jpy": 187000,
+      "reason": "verified",
+      "release_date": "2026-12-10",
+      "sku": "10418",
+      "status": "在庫あり",
+      "title": "スミス&ウェッソン M916 ショットガン (#BC18307)",
+      "url": "https://www.regimentals.jp/shop/g/g10418/"
+    }
+  },
   "pending": {
     "10384": {
       "first_seen": "2026-11-29T17:11:25+00:00",
@@ -205,7 +219,7 @@
         "reason": "detail_not_checked",
         "release_date": null,
         "sku": "4935",
-        "status": "在庫あり",
+        "status": "商談中",
         "title": "MP5A5 短機関銃 (POF製、#B45481)",
         "url": "https://www.regimentals.jp/shop/g/g4935/"
       },
@@ -418,6 +432,7 @@
     "10415": "2026-12-02T02:31:03+00:00",
     "10416": "2026-12-04T01:57:33+00:00",
     "10417": "2026-12-04T01:57:33+00:00",
+    "10418": "2026-12-10T21:24:24+00:00",
     "1297": "2026-11-03T03:26:51+00:00",
     "1389": "2026-11-03T03:26:51+00:00",
     "1445": "2026-11-03T03:26:51+00:00",
