@@ -2,7 +2,7 @@
   "baseline_at": "2026-11-03T03:26:51+00:00",
   "baseline_max_sku": 10396,
   "initialized": true,
-  "last_success_heartbeat": "2026-12-16T03:55:51+00:00",
+  "last_success_heartbeat": "2026-12-16T15:09:26+00:00",
   "notified": {
     "10397": {
       "issue_url": "https://github.com/ZHIQIANGHU2021/chicago-regimentals-monitor/issues/3",
@@ -228,6 +228,22 @@
         "status": "在庫あり",
         "title": "M1 ガーランド ライフル (#5107336)",
         "url": "https://www.regimentals.jp/shop/g/g7474/"
+      },
+      "reason": "old_sku_needs_official_new_arrival_evidence"
+    },
+    "8001-1": {
+      "first_seen": "2026-12-16T15:09:26+00:00",
+      "product": {
+        "branch": "東京店",
+        "category": "無可動実銃",
+        "eligible": false,
+        "price_jpy": 770000,
+        "reason": "detail_not_checked",
+        "release_date": null,
+        "sku": "8001-1",
+        "status": "在庫あり",
+        "title": "M79 グレネード・ランチャー (#207261)",
+        "url": "https://www.regimentals.jp/shop/g/g8001-1/"
       },
       "reason": "old_sku_needs_official_new_arrival_evidence"
     },
@@ -616,6 +632,7 @@
     "7992": "2026-11-03T03:26:51+00:00",
     "8000": "2026-11-03T03:26:51+00:00",
     "8001": "2026-11-03T03:26:51+00:00",
+    "8001-1": "2026-12-16T15:09:26+00:00",
     "8006": "2026-11-03T03:26:51+00:00",
     "8007": "2026-11-03T03:26:51+00:00",
     "8012": "2026-11-03T03:26:51+00:00",
